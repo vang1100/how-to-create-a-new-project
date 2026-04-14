@@ -1,5 +1,10 @@
-1) Open terminal in vscode
-2) 
+1) Open terminal
+2) npm init vite@6
+3) create project nam
+4) react
+5) javascript
+6) code .
+
 node 18 with vite 6
 React > Javascript
 
